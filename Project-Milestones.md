@@ -1,3 +1,8 @@
+9-23-2021
+* learned about Creative Commons Licensing and got advice from Sam and Aaron
+* created third solution bundle (indiv donation acknowledgment)
+* soft launched with email to friends and family 9/20/2021
+
 9-13-21
 * Learned how to set up a YouTube channel and how to upload branding elements
 * Learned how to save keywords in YouTube to improve my chances at SEO
