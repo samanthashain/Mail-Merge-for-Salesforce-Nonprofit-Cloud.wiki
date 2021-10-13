@@ -1,3 +1,9 @@
+10-13-2021
+* 25 subscribers
+* promo video has 90 views
+* released third video
+* Conga sales reps are ready to promote
+
 9-23-2021
 * learned about Creative Commons Licensing and got advice from Sam and Aaron
 * created third solution bundle (indiv donation acknowledgment)
