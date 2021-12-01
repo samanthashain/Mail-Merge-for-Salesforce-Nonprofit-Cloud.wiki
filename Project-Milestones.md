@@ -1,3 +1,11 @@
+12-1-2021
+* first community contribution (Apsona donor profile template)
+* first response video (https://www.youtube.com/watch?v=fwJNRQEB6ww)
+* 43 subscribers
+* all videos have >50 views
+* connected with Conga Learning dept
+* wrote proposal to speak at Conga conference
+
 10-13-2021
 * 25 subscribers
 * promo video has 90 views
