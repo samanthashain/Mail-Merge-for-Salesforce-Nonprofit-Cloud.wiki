@@ -9,7 +9,7 @@ Welcome to the Conga-Composer-for-Nonprofits wiki!  Click below for useful docum
 * Nintex
 * Google Suite
 * Microsoft Suite
-* [Template for future applications](/Conga-Composer-for-Nonprofits/wiki/Template)
+* [Template for future applications](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Template)
 
 # Use Cases
 * Donation Acknowledgment (Receipt)
