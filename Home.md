@@ -3,8 +3,9 @@ Welcome to the Conga-Composer-for-Nonprofits wiki!  Click below for useful docum
 **_WORK IN PROGRESS!! I am in the process of refactoring documentation and moving it to the Wiki section of this repo.  In the future, the code section of the repo will be reserved for metadata, data, and files that can automatically be deployed to any Salesforce instance with NPSP_**
 
 # Third Party Applications
+_Which products exist in the marketplace that can help nonprofits leverage Salesforce AND create beautiful, convenient mail merges?_
 * [Conga Composer](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Conga-Composer)
-* Apsona Document (Email) Generation
+* [Apsona Document (Email) Generation](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Apsona-Email-and-Document-Merge)
 * S Docs
 * Nintex
 * Google Suite
