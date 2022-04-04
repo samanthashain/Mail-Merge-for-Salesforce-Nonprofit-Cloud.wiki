@@ -5,7 +5,7 @@ Welcome to the Conga-Composer-for-Nonprofits wiki!  Click below for useful docum
 # Third Party Applications
 _Which products exist in the marketplace that can help nonprofits leverage Salesforce AND create beautiful, convenient mail merges?_
 * [Conga Composer](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Conga-Composer)
-* [Apsona Document (Email) Generation](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Apsona-Email-and-Document-Merge)
+* [Apsona Email and Document Merge](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Apsona-Email-and-Document-Merge)
 * S Docs
 * Nintex
 * Google Suite
