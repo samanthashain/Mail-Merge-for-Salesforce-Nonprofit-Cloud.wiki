@@ -5,7 +5,7 @@ _As a Fundraiser, I need to download a personalized letter based on a single Hou
 https://www.youtube.com/watch?v=Tg65k3aJDVQ&t=6s
 
 # How to Build It
-Remember, all Conga Composer solutions are a combination of `boilerplate code, base object, queries, templates, and parameters.`
+Remember, all Conga Composer solutions are a combination of `boilerplate code, base object, queries, templates, parameters, and a button.'
 
 ## Base Object
 The base object is Account (Household).
