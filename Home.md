@@ -13,7 +13,7 @@ _Which products exist in the marketplace that can help nonprofits leverage Sales
 * Microsoft Suite
 * [Template for future applications](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Template)
 
-# Use Cases: Fundraising
+# Use Cases
 
 ## Donation Acknowledgment/Receipt
 _As a Fundraiser, I need to download a personalized letter based on a single donation record.  The letter template must include tax information.  This will ensure that I acknowledge the contribution, steward the relationship with the donor, and remain compliant with tax regulations._
