@@ -1,7 +1,7 @@
 # User Story
 _As a Fundraiser, I need to download a personalized letter based on a single Household record. The letter template must include tax information and a summary of the donor's contributions in the previous calendar year. This will ensure that I acknowledge the contribution, steward the relationship with the donor, and remain compliant with tax regulations._
 
-# Video Explanation
+# Video Tutorial
 https://www.youtube.com/watch?v=Tg65k3aJDVQ&t=6s
 
 # How to Build It
