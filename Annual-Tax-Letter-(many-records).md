@@ -2,6 +2,7 @@
 _As a Fundraiser, I need to download a personalized letter for each Household that gave a donation in the previous calendar year. The letter template must include tax information and a summary of the donor's contributions in the previous calendar year. This will ensure that I acknowledge the contribution, steward the relationship with the donor, and remain compliant with tax regulations._
 
 # Video Tutorial
+https://www.youtube.com/watch?v=8ZuFgq8jn74&t=7s
 
 # How to Build It
 Remember, all Conga Composer solutions are a combination of `boilerplate code, base object, queries, templates, parameters, and a button.'
