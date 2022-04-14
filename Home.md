@@ -24,6 +24,7 @@ _As a Fundraiser, I need to download a personalized letter based on a single Hou
 
 ## Annual Tax Letter (many records)
 _As a Fundraiser, I need to download a personalized letter for each Household that gave a donation in the previous calendar year.  The letter template must include tax information and a summary of the donor's contributions in the previous calendar year.  This will ensure that I acknowledge the contribution, steward the relationship with the donor, and remain compliant with tax regulations._
+* [Instructions for Conga Composer](https://github.com/samanthashain/Mail-Merge-for-Salesforce-Nonprofit-Cloud/wiki/Annual-Tax-Letter-(many-records))
 
 ## Budget to Actuals campaign report
 _As Senior Staff, I need to download a report that compares Actual Funds Raised To Date with Budgeted Fundraising Targets.  This will ensure that I am well informed about our fundraising progress._
