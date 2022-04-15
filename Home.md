@@ -35,6 +35,7 @@ _As a Fundraiser, I need to download quick summary of recent engagement with a p
 
 ## Address labels
 _As a Fundraiser, I need to download Donor Addresses in a usable address-label format for printing.  This will ensure that I can efficiently send out donor appeal letters, thank you letters, postcards, etc._
+* [Instructions for Conga Composer](https://github.com/samanthashain/Mail-Merge-for-Salesforce-Nonprofit-Cloud/wiki/Address-Labels-(Conga-Composer))
 
 _As a Program Manager, I need to download Participant Household Addresses in a usable address-label format for printing.  This will ensure that I can effectively send out program invitations, brochures, etc._
 
