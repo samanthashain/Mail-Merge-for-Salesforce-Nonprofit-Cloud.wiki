@@ -31,6 +31,7 @@ _As Senior Staff, I need to download a report that compares Actual Funds Raised 
 
 ## Donor Profile
 _As a Fundraiser, I need to download quick summary of recent engagement with a prospect.  This should include recent gifts, prospecting gifts, activities, campaigns, event registration, etc.  The resulting merge output should be organized in a visually pleasing format.  This will ensure that I am well prepared for high stakes donor meetings._
+* [Instructions for Conga Composer](https://github.com/samanthashain/Mail-Merge-for-Salesforce-Nonprofit-Cloud/wiki/Donor-Profile-(Conga-Composer))
 
 ## Address labels
 _As a Fundraiser, I need to download Donor Addresses in a usable address-label format for printing.  This will ensure that I can efficiently send out donor appeal letters, thank you letters, postcards, etc._
