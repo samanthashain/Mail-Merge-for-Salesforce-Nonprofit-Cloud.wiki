@@ -17,6 +17,7 @@ _Which products exist in the marketplace that can help nonprofits leverage Sales
 
 ## Donation Acknowledgment/Receipt
 _As a Fundraiser, I need to download a personalized letter based on a single donation record.  The letter template must include tax information.  This will ensure that I acknowledge the contribution, steward the relationship with the donor, and remain compliant with tax regulations._
+* [Instructions for Conga Composer](https://github.com/samanthashain/Mail-Merge-for-Salesforce-Nonprofit-Cloud/wiki/Donation-Acknowledgment-Receipt-(Conga-Composer))
 
 ## Annual Tax Letter (single record)
 _As a Fundraiser, I need to download a personalized letter based on a single Household record.  The letter template must include tax information and a summary of the donor's contributions in the previous calendar year.  This will ensure that I acknowledge the contribution, steward the relationship with the donor, and remain compliant with tax regulations._
