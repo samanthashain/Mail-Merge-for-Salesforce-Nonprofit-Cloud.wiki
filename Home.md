@@ -55,6 +55,10 @@ _As a Fundraiser, I need to print personalized fundraising letters for specific 
 ## Program Attendance sheet
 _As a Program Manager, I need to print an Attendance Sheet for all Contacts related to a Service Schedule.  This will enable me to delegate attendance taking to staff who do not have access to Salesforce or wifi._
 
+[Instructions in Apsona](https://github.com/samanthashain/Mail-Merge-for-Salesforce-Nonprofit-Cloud/wiki/Attendance-Sheet-in-PMM-(Apsona))
+
+# Misc
+
 
 [Project Milestones](https://github.com/samanthashain/Conga-Composer-for-Nonprofits/wiki/Project-Milestones): _stream of consciousness style running list of things I am learning/deciding as I build this project, and other project milestones_
 
